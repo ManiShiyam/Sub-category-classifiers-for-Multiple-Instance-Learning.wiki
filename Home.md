@@ -6,6 +6,6 @@ In this page you can download the code which was used in the following papers.
 http://cvip.computing.dundee.ac.uk/papers/smanivannan_miccai_2016.pdf
 2. Siyamalan Manivannan and Caroline Cobb and Stephen Burgess and Emanuele Trucco, "Sub-category Classifiers for Multiple-instance Learning and Its Application to Retinal Nerve Fiber Layer Visibility Classification", submitted to IEEE Transactions on Medical Imaging.
 
-*********** code will be updated soon *********************
+*********** code will be updated after the acceptance of our journal paper *********************
 
-Please use the following email if you have any questions siyam@jfn.ac.lk.
+Please use the following email if you have any questions siyam@eng.jfn.ac.lk
